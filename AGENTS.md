@@ -4,7 +4,7 @@
 
 ### Issue tracker
 
-Issues live in GitHub Issues on this repo (`ericbfriday/fhir-ig-builder`). See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues on this repo (`ericbfriday/-NMDPDonorPatient`). See `docs/agents/issue-tracker.md`.
 
 ### Domain docs
 
