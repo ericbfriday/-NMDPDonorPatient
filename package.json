@@ -9,7 +9,7 @@
     "url": "https://github.com/nmdp-ig/fhir-ig-builder.git"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.12.0"
   },
   "packageManager": "pnpm@10.33.0",
   "volta": {
@@ -26,5 +26,10 @@
   },
   "devDependencies": {
     "fsh-sushi": "^3.13.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "fsh-sushi>fhir-package-loader": "^3.0.0"
+    }
   }
 }

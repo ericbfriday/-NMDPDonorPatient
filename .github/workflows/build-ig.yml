@@ -91,6 +91,11 @@ jobs:
         if: steps.ig-publisher-cache.outputs.cache-hit != 'true'
         run: bash _updatePublisher.sh -y
 
+      - name: Install Jekyll
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y jekyll
+
       - name: Run IG Publisher
         run: java -jar input-cache/publisher.jar -ig ig.ini -no-sushi
 
